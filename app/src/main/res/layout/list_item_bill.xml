@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    list_item_bill.xml
+    Custom layout for each row in the ListView.
+    Displays: Row number | Month name | Final Cost
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:orientation="horizontal"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:gravity="center_vertical"
+    android:background="@color/colorSurface">
+
+    <!-- Row number badge -->
+    <TextView
+        android:id="@+id/tvItemIndex"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:text="1"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimary"
+        android:gravity="center"
+        android:background="@drawable/badge_background"
+        android:layout_marginEnd="12dp" />
+
+    <!-- Lightning icon -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚡"
+        android:textSize="18sp"
+        android:layout_marginEnd="10dp" />
+
+    <!-- Month name -->
+    <TextView
+        android:id="@+id/tvItemMonth"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="January"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorTextPrimary" />
+
+    <!-- Final cost -->
+    <TextView
+        android:id="@+id/tvItemFinalCost"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RM 0.00"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorAccent" />
+
+    <!-- Chevron arrow -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" ›"
+        android:textSize="20sp"
+        android:textColor="@color/colorTextSecondary"
+        android:layout_marginStart="4dp" />
+
+</LinearLayout>

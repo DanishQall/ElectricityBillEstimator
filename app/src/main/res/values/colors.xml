@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ── DARK RED THEME ──────────────────────────────── -->
+    <color name="colorPrimary">#B71C1C</color>
+    <color name="colorPrimaryDark">#7F0000</color>
+    <color name="colorPrimaryVariant">#C62828</color>
+    <color name="colorOnPrimaryLight">#FFCDD2</color>
+    <color name="colorBackground">#FFF8F8</color>
+    <color name="colorResultBackground">#FFEBEE</color>
+    <color name="colorTextPrimary">#4A0000</color>
+
+    <!-- ── YELLOW LIGHT THEME ─────────────────────────── -->
+    <color name="colorPrimaryYellow">#F9A825</color>
+    <color name="colorPrimaryDarkYellow">#F57F17</color>
+    <color name="colorPrimaryVariantYellow">#FBC02D</color>
+    <color name="colorOnPrimaryLightYellow">#FFF9C4</color>
+    <color name="colorBackgroundYellow">#FFFDE7</color>
+    <color name="colorResultBackgroundYellow">#FFF9C4</color>
+    <color name="colorTextPrimaryYellow">#4A3800</color>
+
+    <!-- ── SHARED ──────────────────────────────────────── -->
+    <color name="colorAccent">#FF6F00</color>
+    <color name="colorAccentLight">#FF8F00</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#212121</color>
+    <color name="colorTextSecondary">#6B7280</color>
+    <color name="colorDivider">#E0E0E0</color>
+    <color name="colorError">#D32F2F</color>
+    <color name="colorSuccess">#388E3C</color>
+    <color name="colorControlHighlight">#1AB71C1C</color>
+</resources>
